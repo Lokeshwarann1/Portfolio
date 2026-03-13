@@ -8,8 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const phrases = [
     'FPV Drone Pilot',
     'Data Analyst',
-    'Frontend Developer',
-    'Data Science & Analytics Certified'
+    'Frontend Developer'
   ];
   const typedEl = document.getElementById('typedText');
   let phraseIndex = 0;
